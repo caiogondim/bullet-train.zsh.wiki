@@ -16,18 +16,18 @@ BULLETTRAIN_PROMPT_ORDER=(
 )
 ```
 
-![Prompt_Order](./img/tips/prompt_order.png)
+![Prompt_Order](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/tips/prompt_order.png)
 
 ### BULLETTRAIN_GIT_PROMPT_CMD
 
 Allows you to specify custom git prompt command. This makes it possible to
 change:
 
-![Git_Prompt_Origin](./img/tips/git_prompt_origin.png)
+![Git_Prompt_Origin](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/tips/git_prompt_origin.png)
 
 into:
 
-![Git_Prompt_Command](./img/tips/git_prompt_command.png)
+![Git_Prompt_Command](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/tips/git_prompt_command.png)
 
 with:
 
@@ -53,4 +53,4 @@ custom_git_prompt() {
 
 which gives:
 
-![Git_Prompt_Function](./img/tips/git_prompt_function.png)
+![Git_Prompt_Function](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/tips/git_prompt_function.png)
