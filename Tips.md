@@ -1,4 +1,4 @@
-## BULLETTRAIN_PROMPT_ORDER
+## `BULLETTRAIN_PROMPT_ORDER`
 
 This gives ability to customize order and put user-defined segment on prompt.
 
@@ -16,7 +16,7 @@ BULLETTRAIN_PROMPT_ORDER=(
 
 ![Prompt_Order](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/tips/prompt_order.png)
 
-## BULLETTRAIN_GIT_PROMPT_CMD
+## `BULLETTRAIN_GIT_PROMPT_CMD`
 
 Allows you to specify custom git prompt command. This makes it possible to
 change:
