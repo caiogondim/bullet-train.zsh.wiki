@@ -1,6 +1,6 @@
 ## Solarized dark
 
-![Preview](http://raw.github.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/preview/solarized-dark.png)
+![Preview](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/screenshots/solarized-dark.png)
 
 ## Monokai
 
