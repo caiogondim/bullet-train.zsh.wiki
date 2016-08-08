@@ -4,12 +4,12 @@
 
 ## Monokai
 
-![Preview](http://raw.github.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/preview/monokai.png)
+![Preview](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/screenshots/monokai.png)
 
 ## Tomorrow Night Eighties
 
-![Preview](http://raw.github.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/preview/tomorrow-night-eighties.png)
+![Preview](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/screenshots/tomorrow-night-eighties.png)
 
 ## Tomorrow Night Bright
 
-![Preview](http://raw.github.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/preview/tomorrow-night-bright.png)
+![Preview](https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/img/wiki/screenshots/tomorrow-night-bright.png)
